@@ -11,3 +11,17 @@
 .fullscreen-mode .keyboard-guide{display:none}
 @media(max-width:650px){.fullscreen-mode .stage{max-height:calc(100dvh - 60px)}}
 @media(max-height:550px) and (orientation:landscape){.fullscreen-mode .topbar,.fullscreen-mode footer{display:none}.fullscreen-mode main{padding:0;max-width:960px}.fullscreen-mode .game-shell{border-radius:0}.fullscreen-mode .game-bar{height:34px}.fullscreen-mode .stage{height:calc(100dvh - 70px);width:auto;max-width:100%;aspect-ratio:16/9;margin:auto}.fullscreen-mode .touch-controls{padding:5px 20px}.fullscreen-mode .touch-controls button{height:48px}.fullscreen-mode .keyboard-guide{display:none}}
+/* WCAG 2.2: bersagli >=44px e contrasto testo AA (audit design system) */
+.back{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 8px;color:#5a625a;border-radius:10px}
+.brand{min-width:44px;min-height:44px;padding:3px 0}
+.icon-button{min-width:44px;height:44px}
+.primary{min-height:44px}
+.continue,.text-button{min-width:44px;min-height:44px;padding:10px 12px}
+.secondary{color:var(--accent-dark)}
+footer a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;padding:0 8px;border-radius:10px}
+.lead,.start-hint,.keyboard-guide,.touch-controls p,.world small{color:#5b6259}
+.section-line h2{color:#4e554b}
+.section-line>span,.level-card small{color:#7d5c10}
+.level-card>span:first-child,.touch-controls button.run{color:var(--accent-dark)}
+.help p{color:#565c4e}
+footer{color:#5b6259}
