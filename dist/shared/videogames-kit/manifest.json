@@ -74,8 +74,8 @@
     },
     {
       "path": "styles/game-ui.css",
-      "bytes": 8749,
-      "sha256": "3bfa10636b4877b9af643149c6cb87be423db24f7e01cc91de5ff5f2d47fe608"
+      "bytes": 8864,
+      "sha256": "479e6ceadcd83f4e5051a036aaab2db5fe9ab6461b999442f15890e3fe993450"
     },
     {
       "path": "styles/integration.css",
